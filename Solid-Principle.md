@@ -20,7 +20,7 @@ Produce more extensible, maintainable, and understandable software code.
 Produce the code that is modular, feature specific, and is extremely testable.
 
 
-Design principles
+<h1>Design principles</h1>
 Let’s look at the definition of the five design principles.
 
 In the Single Responsibility Principle (SRP), each class should be responsible for a single part or functionality of the system.
